@@ -107,7 +107,6 @@ Gentle, easy movements that toddlers can copy.
 ```
 토리에 추가: `Tori moves like a wobbly toddler. No sailor suit.`
 재키에 추가: `Jackie looks friendly and kind in every pose.`
-릴리는 로지와 같은 그림에 함께 넣지 말고 각자 따로 만듭니다.
 
 ---
 
