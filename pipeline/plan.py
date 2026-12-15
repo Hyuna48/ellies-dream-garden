@@ -33,6 +33,7 @@ class SongPlan(BaseModel):
     lesson_ko: str = Field(description="이번 편에서 아이가 배우는 한 가지 (인성 또는 생활 습관)")
     chorus_ko: str = Field(description="후렴. 4~6단어, 의성어 1개 포함")
     chorus_en: str
+    english_word: str = Field(description="마지막 정리 구간에서 배울 주제 영어 단어 하나와 뜻, 예: brush (양치하다)")
     hand_gestures: list[str] = Field(description="따라 할 손동작 1~2개")
     lyrics_ko: str = Field(description="전체 가사 (1절, 후렴, 2절, 후렴)")
     lyrics_en: str = Field(description="영어 자막용 번역")
@@ -83,7 +84,7 @@ def summary_md(plan_id: str, p: SongPlan) -> str:
     return (
         f"🐘 새 기획안: {p.topic}\nID: {plan_id}\n\n"
         f"배울 점: {p.lesson_ko}\n후렴: {p.chorus_ko} / {p.chorus_en}\n"
-        f"손동작: {', '.join(p.hand_gestures)}\n등장: {', '.join(p.characters)}\n\n"
+        f"영어 단어: {p.english_word}\n손동작: {', '.join(p.hand_gestures)}\n등장: {', '.join(p.characters)}\n\n"
         f"가사\n{p.lyrics_ko}\n\n제목: {p.metadata_ko.title}\n점검: {p.safety_check}\n\n"
         f"승인하려면 /approve {plan_id}\n수정 요청은 /revise {plan_id} 바꿀 내용"
     )

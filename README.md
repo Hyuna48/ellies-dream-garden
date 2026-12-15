@@ -16,6 +16,7 @@
 
 ## 폴더
 - `docs/world-bible.md` 세계관과 톤 규칙 (모든 생성의 기준)
+- `docs/episodes.md` 1~50화 주제 목록
 - `config/channel.toml` 채널 설정, 예산 한도
 - `pipeline/` 단계별 코드
 - `plans/` 기획안과 승인 상태
