@@ -1,0 +1,37 @@
+name: 1. 기획안 만들기
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "에피소드 주제 (예: 양치 노래)"
+        required: true
+        default: "양치 노래"
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: 기획안 생성
+        id: plan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOPIC: ${{ inputs.topic }}
+        run: echo "id=$(python -m pipeline.plan "$TOPIC")" >> "$GITHUB_OUTPUT"
+      - name: 텔레그램으로 승인 요청
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m pipeline.telegram send "plans/${{ steps.plan.outputs.id }}.md"
+      - name: 기획안 저장
+        run: |
+          git config user.name "ellie-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add plans
+          git commit -m "기획안: ${{ steps.plan.outputs.id }}"
+          git push

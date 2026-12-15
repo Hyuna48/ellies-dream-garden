@@ -1,0 +1,39 @@
+name: 2. 텔레그램 승인 확인
+on:
+  schedule:
+    - cron: "0 */3 * * *"   # 3시간마다 (무료 시간 아끼기)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: 승인 명령 읽기
+        id: check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ids=$(python -m pipeline.telegram check | tr '\n' ' ')
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+      - name: 상태 저장
+        run: |
+          git config user.name "ellie-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add plans
+          git diff --cached --quiet || (git commit -m "승인 상태 갱신" && git push)
+      - name: 승인된 기획안 제작 시작
+        if: steps.check.outputs.ids != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in ${{ steps.check.outputs.ids }}; do
+            gh workflow run produce.yml -f plan_id="$id"
+          done

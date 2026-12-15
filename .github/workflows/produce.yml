@@ -1,0 +1,17 @@
+name: 3. 제작과 비공개 업로드
+on:
+  workflow_dispatch:
+    inputs:
+      plan_id:
+        description: "승인된 기획안 ID"
+        required: true
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: 준비 중
+        run: |
+          echo "다음 단계에서 구현: 노래 생성, 캐릭터 영상 클립, 한/영 자막, 16:9와 9:16 렌더, 썸네일, 유튜브 비공개 업로드, 텔레그램 알림"
+          echo "plan: ${{ inputs.plan_id }}"
