@@ -275,11 +275,17 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
 
     pieces = []
     starts = [t[0] for t in times if t[0] is not None]
+    prev_end = 0.0
     for i, (p, (s0, e0)) in enumerate(zip(parts, times)):
         if p["speaker"] != "narration" and s0 is not None:
             nxt = next((x for x in starts if x > s0), None)
-            t = int(max(0, s0 - 120))
-            end = min(e0 + 400, nxt - 60) if nxt else e0 + 600
+            if e0 - s0 < 300:  # 타임스탬프가 뭉개진 짧은 외침: 앞 파트 끝~다음 파트 시작 사이 전체
+                t = int(prev_end + 150)
+                end = (nxt - 60) if nxt else e0 + 1500
+            else:
+                t = int(max(prev_end + 50, s0 - 120))
+                end = min(e0 + 400, nxt - 60) if nxt else e0 + 600
+            prev_end = e0
             d = int(end - t)
             seg = work / f"seg{i:02d}.wav"
             ff(["-ss", f"{t/1000:.3f}", "-t", f"{d/1000:.3f}", "-i", str(vocal), "-ac", "1", str(seg)])
