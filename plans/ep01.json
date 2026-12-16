@@ -1,0 +1,351 @@
+{
+  "id": "ep01",
+  "status": "waiting_approval",
+  "plan": {
+    "topic": "1화 엘리의 첫 인사: 무지개 마을에 처음 온 수줍은 엘리가 친구들의 이름을 부르며 용기 내어 먼저 인사하는 이야기",
+    "title_ko": "엘리의 첫 인사",
+    "lesson_ko": "친구의 이름을 알고 불러 주며 반갑게 먼저 인사해요. 부끄러워도 조금씩 용기를 내요.",
+    "catchphrase_ko": "안녕, 반가워!",
+    "english_word": "hello (안녕)",
+    "synopsis_ko": "보라색 아기 코끼리 엘리가 나무다리를 건너 무지개 마을에 처음 옵니다. 꽃밭에서 노는 친구들에게 인사하고 싶지만 부끄러워 큰 귀로 얼굴을 가립니다. 메이 선생님이 가방에서 나뭇가지를 꺼내 친구들을 한 명씩 가리키며 이름을 알려 주고, 엘리는 로지, 릴리, 재키, 토리의 이름을 부르며 '안녕, 반가워!' 하고 먼저 인사합니다. 재키의 '까꿍' 장난에 깜짝 놀라기도 하지만 재키가 사과하고 꽃을 건네며 친구가 됩니다. 마지막에 메이 선생님이 인사의 소중함을 정리하고 영어 단어 hello를 함께 말해 봅니다.",
+    "characters": [
+      "ellie",
+      "mei",
+      "rosie",
+      "lily",
+      "jackie",
+      "tori"
+    ],
+    "scenes": [
+      {
+        "no": 1,
+        "seconds": "0-5",
+        "location": "무지개가 뜬 마을 언덕 위 꽃밭",
+        "action_ko": "엘리가 화면 가운데로 살금살금 걸어 나와 큰 귀 뒤에서 얼굴을 살짝 내밀고 수줍게 작은 손을 흔든다. 뒤로 무지개와 풍차가 보인다.",
+        "video_prompt_en": "Ellie, a small purple baby elephant with big soft ears, steps shyly into the center of a pastel flower field on a hill, a gentle rainbow and a wooden windmill behind her. She peeks out from behind her big ears and gives a tiny wave to the camera with a shy smile. Warm sunlight, soft 3D animation, calm slow camera push-in, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "ellie",
+            "text_ko": "안녕… 난 엘리야.",
+            "text_en": "Hi... I'm Ellie.",
+            "emotion": "shy"
+          }
+        ],
+        "sfx": [
+          "soft chime",
+          "light breeze"
+        ]
+      },
+      {
+        "no": 2,
+        "seconds": "5-18",
+        "location": "시냇물 위 나무다리와 마을 입구",
+        "action_ko": "엘리가 작은 배낭을 메고 나무다리를 조심조심 건넌다. 다리 끝에서 메이 선생님이 두 팔을 벌려 반갑게 맞이한다. 엘리는 깜짝 놀라 귀로 얼굴을 가렸다가 살짝 고개를 끄덕인다.",
+        "video_prompt_en": "Ellie the purple baby elephant wearing a tiny backpack walks carefully across a wooden bridge over a calm stream. At the end of the bridge Mei, a kind fluffy sheep teacher carrying a cloth bag, smiles warmly and opens her arms in welcome. Ellie covers her face with her big ears, then peeks out and nods shyly. Medium shot, gentle pan, pastel fairytale village with cottages, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "mei",
+            "text_ko": "어서 와, 엘리야!",
+            "text_en": "Welcome, Ellie!",
+            "emotion": "warm"
+          },
+          {
+            "speaker": "mei",
+            "text_ko": "나는 메이 선생님이야.",
+            "text_en": "I'm Teacher Mei.",
+            "emotion": "gentle"
+          }
+        ],
+        "sfx": [
+          "soft wooden footsteps",
+          "gentle stream"
+        ]
+      },
+      {
+        "no": 3,
+        "seconds": "18-30",
+        "location": "꽃밭 옆 커다란 나무 뒤",
+        "action_ko": "멀리 꽃밭에서 로지, 릴리, 재키, 토리가 즐겁게 웃으며 논다. 엘리는 나무 뒤에 숨어 친구들을 바라보다가 한 발 나가려다 다시 숨고, 귀로 얼굴을 가린다. 메이가 엘리를 다정하게 바라본다.",
+        "video_prompt_en": "In the background, Rosie the rabbit, Lily the baby deer, Jackie the fox and Tori the little yellow duckling play happily in a pastel flower field. In the foreground Ellie the purple baby elephant hides behind a big tree, peeks out, takes one small step forward, then hides again and covers her face with her big ears. Mei the sheep watches her kindly. Over-the-shoulder shot, soft focus background, warm light, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "ellie",
+            "text_ko": "인사하고 싶은데…",
+            "text_en": "I want to say hi...",
+            "emotion": "hesitant"
+          },
+          {
+            "speaker": "ellie",
+            "text_ko": "너무 부끄러워.",
+            "text_en": "I'm too shy.",
+            "emotion": "shy"
+          }
+        ],
+        "sfx": [
+          "distant soft giggles",
+          "birds chirping"
+        ]
+      },
+      {
+        "no": 4,
+        "seconds": "30-45",
+        "location": "커다란 나무 아래",
+        "action_ko": "메이가 엘리 옆에 쪼그려 앉아 가방에서 나뭇가지를 꺼낸다. 나뭇가지로 꽃밭의 친구들을 한 명씩 가리키며 차분하게 알려 준다. 엘리가 귀를 조금 내리고 귀 기울인다.",
+        "video_prompt_en": "Mei the sheep kneels beside Ellie under a big tree and pulls a small wooden twig out of her cloth bag. She gently points the twig toward each friend in the flower field one by one. Ellie slowly lowers her big ears and listens with curious eyes. Close-up of Mei smiling, then two-shot, calm pacing, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "mei",
+            "text_ko": "이름을 알면 쉬워.",
+            "text_en": "Knowing names makes it easy.",
+            "emotion": "gentle"
+          },
+          {
+            "speaker": "mei",
+            "text_ko": "이름 부르고 인사해 봐.",
+            "text_en": "Call their name and say hi.",
+            "emotion": "encouraging"
+          },
+          {
+            "speaker": "mei",
+            "text_ko": "저 토끼는 로지야.",
+            "text_en": "That bunny is Rosie.",
+            "emotion": "gentle"
+          }
+        ],
+        "sfx": [
+          "soft rustle of bag",
+          "light twig tap"
+        ]
+      },
+      {
+        "no": 5,
+        "seconds": "45-60",
+        "location": "꽃밭 한가운데",
+        "action_ko": "엘리가 귀를 반쯤 가린 채 천천히 로지에게 다가가 작은 목소리로 인사한다. 로지가 깡충 뛰며 환하게 웃고 똑같이 인사해 준다. 엘리의 볼이 발그레해진다.",
+        "video_prompt_en": "Ellie the purple baby elephant slowly walks up to Rosie the rabbit in the middle of the flower field, her ears half covering her face. She speaks softly. Rosie hops happily with a bright smile and waves back. Ellie's cheeks turn rosy pink and she smiles. Close-up on each speaker, gentle camera, pastel colors, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "ellie",
+            "text_ko": "로지야… 안녕, 반가워!",
+            "text_en": "Rosie... Hello, nice to meet you!",
+            "emotion": "shy"
+          },
+          {
+            "speaker": "rosie",
+            "text_ko": "엘리야, 안녕, 반가워!",
+            "text_en": "Hello Ellie, nice to meet you!",
+            "emotion": "cheerful"
+          }
+        ],
+        "sfx": [
+          "soft hop boing",
+          "gentle sparkle"
+        ]
+      },
+      {
+        "no": 6,
+        "seconds": "60-73",
+        "location": "시냇가 옆 풀밭 (물에서 떨어진 곳)",
+        "action_ko": "메이가 나뭇가지로 풀밭의 릴리를 가리킨다. 엘리가 이번엔 귀를 조금 더 내리고 조금 더 큰 목소리로 릴리에게 인사한다. 릴리가 꼬리를 살랑이며 같이 놀자고 한다.",
+        "video_prompt_en": "Mei the sheep points her twig toward Lily the baby deer standing on soft grass well away from the stream's edge. Ellie walks over with her ears lowered a little more and waves with more confidence. Lily wags her little tail and nods happily, inviting Ellie to play. Medium shot, warm sunlight on the grass, calm stream far in background, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "ellie",
+            "text_ko": "릴리야, 안녕, 반가워!",
+            "text_en": "Hello Lily, nice to meet you!",
+            "emotion": "brave"
+          },
+          {
+            "speaker": "lily",
+            "text_ko": "엘리야, 같이 놀자!",
+            "text_en": "Ellie, let's play!",
+            "emotion": "sweet"
+          }
+        ],
+        "sfx": [
+          "soft grass rustle",
+          "gentle water trickle"
+        ]
+      },
+      {
+        "no": 7,
+        "seconds": "73-88",
+        "location": "해바라기 밭",
+        "action_ko": "엘리가 해바라기 밭을 지나가는데 재키가 커다란 해바라기 뒤에서 살짝 얼굴을 내밀며 '까꿍!' 한다. 엘리가 깜짝 놀라 귀로 얼굴을 쏙 가린다. 재키가 엘리 표정을 보고 귀를 축 늘어뜨린다.",
+        "video_prompt_en": "Ellie the purple baby elephant walks past tall sunflowers. Jackie, a playful orange fox, gently peeks out from behind a big sunflower with a friendly grin for a peekaboo. Ellie gets a small surprise and quickly covers her face with her big ears. Jackie notices, his ears droop and his grin turns worried. Soft comedic timing, no sudden flashes, warm pastel light, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "jackie",
+            "text_ko": "까꿍!",
+            "text_en": "Peekaboo!",
+            "emotion": "playful"
+          },
+          {
+            "speaker": "ellie",
+            "text_ko": "앗, 깜짝이야!",
+            "text_en": "Oh! You surprised me!",
+            "emotion": "startled"
+          }
+        ],
+        "sfx": [
+          "soft leaf swish",
+          "gentle pop"
+        ]
+      },
+      {
+        "no": 8,
+        "seconds": "88-100",
+        "location": "해바라기 밭",
+        "action_ko": "재키가 엘리 앞에 다가와 고개 숙여 사과하고 작은 노란 꽃 한 송이를 건넨다. 엘리가 천천히 귀를 내리고 꽃을 받으며 웃는다. 그리고 용기 내어 재키 이름을 부르며 인사한다.",
+        "video_prompt_en": "Jackie the fox steps in front of Ellie, bows his head kindly to apologize, and offers her a small yellow flower. Ellie slowly lowers her big ears, takes the flower with her trunk, and smiles. Then she bravely waves to Jackie. Jackie smiles back with relief. Close-ups alternating between the two, soft warm light, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "jackie",
+            "text_ko": "놀랐지? 미안해.",
+            "text_en": "Did I scare you? Sorry.",
+            "emotion": "sorry"
+          },
+          {
+            "speaker": "ellie",
+            "text_ko": "괜찮아. 재키야, 안녕!",
+            "text_en": "It's okay. Hi, Jackie!",
+            "emotion": "brave"
+          },
+          {
+            "speaker": "jackie",
+            "text_ko": "안녕, 반가워!",
+            "text_en": "Hello, nice to meet you!",
+            "emotion": "happy"
+          }
+        ],
+        "sfx": [
+          "soft flower rustle",
+          "gentle chime"
+        ]
+      },
+      {
+        "no": 9,
+        "seconds": "100-115",
+        "location": "꽃밭 가장자리 오솔길",
+        "action_ko": "토리가 뒤뚱뒤뚱 걸어와 엘리 발치에서 자기 이름을 외치며 날개를 파닥인다. 엘리가 무릎을 굽혀 눈높이를 맞추고 다정하게 인사한다. 토리가 신나서 엘리 코에 살짝 몸을 기댄다.",
+        "video_prompt_en": "Tori, a tiny yellow baby duckling, waddles along a flower path toward Ellie, flapping her little wings and babbling happily. Ellie the purple baby elephant bends down to Tori's eye level and smiles warmly. Tori snuggles gently against Ellie's trunk. Low-angle cute close-up, soft bokeh flowers, warm sunlight, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "tori",
+            "text_ko": "토리! 토리!",
+            "text_en": "Tori! Tori!",
+            "emotion": "excited"
+          },
+          {
+            "speaker": "ellie",
+            "text_ko": "토리야, 안녕, 반가워!",
+            "text_en": "Hello Tori, nice to meet you!",
+            "emotion": "gentle"
+          },
+          {
+            "speaker": "tori",
+            "text_ko": "꽥꽥!",
+            "text_en": "Quack quack!",
+            "emotion": "happy"
+          }
+        ],
+        "sfx": [
+          "tiny waddle steps",
+          "soft quack"
+        ]
+      },
+      {
+        "no": 10,
+        "seconds": "115-130",
+        "location": "무지개가 뜬 꽃밭 한가운데",
+        "action_ko": "친구들이 엘리 주위에 둥글게 모인다. 엘리가 귀를 활짝 펴고 친구들 한 명 한 명을 바라보며 크게 웃는다. 하늘에 무지개가 더 선명하게 뜨고 모두 함께 손을 흔든다.",
+        "video_prompt_en": "Rosie the rabbit, Lily the baby deer, Jackie the fox and Tori the duckling gather in a friendly circle around Ellie in the middle of a flower field. Ellie spreads her big ears open proudly and smiles brightly at each friend. A soft rainbow glows gently in the sky as everyone waves together. Slow circling camera, warm golden light, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "ellie",
+            "text_ko": "용기 내니까 좋아!",
+            "text_en": "Being brave feels good!",
+            "emotion": "proud"
+          },
+          {
+            "speaker": "rosie",
+            "text_ko": "우리 모두 친구야!",
+            "text_en": "We're all friends!",
+            "emotion": "cheerful"
+          },
+          {
+            "speaker": "tori",
+            "text_ko": "토리!",
+            "text_en": "Tori!",
+            "emotion": "happy"
+          }
+        ],
+        "sfx": [
+          "gentle sparkle",
+          "soft group laugh"
+        ]
+      },
+      {
+        "no": 11,
+        "seconds": "130-150",
+        "location": "꽃밭 앞 메이 선생님 자리",
+        "action_ko": "메이가 나뭇가지를 들고 화면을 보며 오늘 배운 것을 정리한다. 영어 단어 hello를 알려 주고, 엘리와 친구들이 함께 손을 흔들며 따라 말한다. 모두 화면을 향해 인사하며 마무리.",
+        "video_prompt_en": "Mei the sheep stands in front of the flower field holding her small twig and faces the camera with a warm smile. Ellie and all friends stand beside her. Together they wave at the camera happily, Ellie with ears open wide. Rainbow and windmill in background, calm medium shot, gentle fade out, no on-screen text.",
+        "dialogue": [
+          {
+            "speaker": "mei",
+            "text_ko": "이름 부르고 인사해요.",
+            "text_en": "Call names and say hello.",
+            "emotion": "gentle"
+          },
+          {
+            "speaker": "mei",
+            "text_ko": "안녕은 영어로 hello!",
+            "text_en": "Annyeong in English is hello!",
+            "emotion": "cheerful"
+          },
+          {
+            "speaker": "ellie",
+            "text_ko": "Hello! 또 만나요!",
+            "text_en": "Hello! See you again!",
+            "emotion": "happy"
+          }
+        ],
+        "sfx": [
+          "soft chime",
+          "light breeze"
+        ]
+      }
+    ],
+    "bgm_prompt_en": "Gentle, warm instrumental background music for toddlers, no vocals, about 88 BPM, soft ukulele, light glockenspiel, mellow piano and soft pizzicato strings, bright and calm mood like a sunny morning in a pastel fairytale village, slight shy and curious feel at the start growing into a happy friendly finish, no loud drums, smooth and soothing.",
+    "shorts_cut_seconds": "73-115",
+    "metadata_ko": {
+      "title": "엘리의 첫 인사 | 친구야, 안녕 반가워! | 엘리의 꿈의 정원 1화",
+      "description": "무지개 마을에 처음 온 수줍은 아기 코끼리 엘리! 부끄러워 귀로 얼굴을 가리던 엘리가 메이 선생님의 도움으로 로지, 릴리, 재키, 토리의 이름을 부르며 용기 내어 먼저 인사해요. 함께 따라 말해요: 안녕, 반가워! 마지막엔 영어 단어 hello도 배워요. 2~5세 유아를 위한 따뜻한 3D 스토리 애니메이션.",
+      "hashtags": [
+        "#엘리의꿈의정원",
+        "#유아애니메이션",
+        "#인사하기",
+        "#인성교육",
+        "#유아영어",
+        "#hello",
+        "#아기코끼리"
+      ]
+    },
+    "metadata_en": {
+      "title": "Ellie's First Hello | Hello, Nice to Meet You! | Ellie's Dream Garden Ep.1",
+      "description": "Shy little purple elephant Ellie arrives in the Rainbow Village for the first time! She hides behind her big ears, but with Teacher Mei's help she learns her new friends' names—Rosie, Lily, Jackie and Tori—and bravely says hello first. Learn the English word 'hello' together! A calm, warm 3D story animation for kids ages 2-5.",
+      "hashtags": [
+        "#EllieDreamGarden",
+        "#KidsAnimation",
+        "#SayHello",
+        "#Toddlers",
+        "#LearnEnglish",
+        "#Friendship",
+        "#BabyElephant"
+      ]
+    },
+    "safety_check": "덤보식 귀 비행·서커스 모자 없음, 스컹크 없음(밤비 조합 회피), 토리 세일러복 없음, 기존 동요·대사 차용 없음, 재키 장난은 안전한 까꿍 후 사과, 물가 장면은 물에서 떨어진 풀밭으로 설정, 부모 미등장·어른은 메이뿐, 빠른 컷·번쩍임 없음."
+  },
+  "history": []
+}
