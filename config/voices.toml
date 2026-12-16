@@ -13,9 +13,9 @@ voice_id = "1AVl0nPZHzFoNVfV5np9"
 pitch = 0
 
 [rosie]
-name = "Lola - Young Anime & Cartoon"
-owner = "4b939ae9ec7cfd4faecea4e2897cec7bbdf098e3bce27f7c7193179b7729ac35"
-voice_id = "N6qqKFFNwjlxdW6BXD71"
+name = "Eunseo - Bright Korean Narrator"
+owner = "ea9c116191a077ff1826bf49f1e0086834185c580180adc0be3922ed0043d8e3"
+voice_id = "l0WyvZ2A2SHEx2ueeJyA"
 pitch = 2
 
 [lily]
@@ -25,10 +25,17 @@ voice_id = "gT64YmObGzsf52kf6Vpk"
 pitch = 2
 
 [jackie]
-name = "Adik M - Playful Cartoon Character"
-owner = "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6"
-voice_id = "pt0Iailp6NXMdRw1n3c5"
-pitch = 2
+name = "Suhee - Playful Korean Storyteller"
+owner = "3504321275df2abad94fcba7b933fbe7e025d2d09615c4c785f47d92f12e4e3e"
+voice_id = "bKbqe2b31tBqUD9G9wrr"
+pitch = 0
+
+[jackie_b]
+# 재키 후보 2: 남성 목소리
+name = "Zevi - Natural Korean Male"
+owner = "79cbaf3ca6e9b26aff27dae5848050540175c434cce79ff021988c7911f1a70f"
+voice_id = "TsSywXyTLZeD4hLOce05"
+pitch = 0
 
 [tori]
 name = "Valf - High-Pitched, Cute Anime"

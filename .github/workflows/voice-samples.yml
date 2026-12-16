@@ -1,0 +1,22 @@
+name: 캐릭터 목소리 샘플
+on: { workflow_dispatch: {} }
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m pipeline.voice_samples
+      - run: |
+          git config user.name "ellie-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f assets/voices
+          git commit -m "캐릭터 목소리 샘플" || exit 0
+          git pull --rebase -q && git push
