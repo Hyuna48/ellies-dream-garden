@@ -1,0 +1,378 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "bright upbeat Korean children's song",
+   "happy and bouncy",
+   "around 116 bpm",
+   "major key",
+   "xylophone",
+   "ukulele",
+   "glockenspiel",
+   "toy piano",
+   "hand claps",
+   "cute cheerful vocals",
+   "fun easy sing-along melody",
+   "warm and friendly, not overstimulating"
+  ],
+  "negative_global_styles": [
+   "slow ballad",
+   "sad",
+   "dark",
+   "heavy rock",
+   "EDM drops",
+   "screaming",
+   "harsh",
+   "distortion",
+   "deep male vocals",
+   "operatic"
+  ],
+  "sections": [
+   {
+    "section_name": "Intro",
+    "positive_local_styles": [
+     "short bright instrumental intro"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 4000,
+    "lines": []
+   },
+   {
+    "section_name": "1절 all 0",
+    "positive_local_styles": [
+     "everyone sings together, full and bright"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 9200,
+    "lines": [
+     "꿈의 정원에 놀러 와",
+     "무지개 마을로 모여라"
+    ]
+   },
+   {
+    "section_name": "1절 ellie 1",
+    "positive_local_styles": [
+     "solo vocal, clear and cute"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 13800,
+    "lines": [
+     "나는 엘리, 아기 코끼리",
+     "아직 조금 부끄럽지만",
+     "내가 먼저 인사할게, 안녕!"
+    ]
+   },
+   {
+    "section_name": "1절 all 2",
+    "positive_local_styles": [
+     "everyone sings together, full and bright"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3000,
+    "lines": [
+     "안녕!"
+    ]
+   },
+   {
+    "section_name": "1절 mei 3",
+    "positive_local_styles": [
+     "solo vocal, clear and cute"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 9200,
+    "lines": [
+     "나는 메이, 몽실몽실 양 선생님",
+     "다 함께 배워 볼까요?"
+    ]
+   },
+   {
+    "section_name": "1절 all 4",
+    "positive_local_styles": [
+     "everyone sings together, full and bright"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 3000,
+    "lines": [
+     "좋아요!"
+    ]
+   },
+   {
+    "section_name": "후렴 all 5",
+    "positive_local_styles": [
+     "everyone sings together, full and bright"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 18400,
+    "lines": [
+     "안녕 친구야 만나서 반가워 짝짝!",
+     "안녕 친구야 만나서 반가워 짝짝!",
+     "이름을 불러 주면 웃음꽃이 피어요",
+     "안녕 친구야 만나서 반가워 짝짝!"
+    ]
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "short happy ending"
+    ],
+    "negative_local_styles": [],
+    "duration_ms": 4000,
+    "lines": []
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "꿈의",
+   "start_ms": 9620,
+   "end_ms": 9740
+  },
+  {
+   "word": "정원에",
+   "start_ms": 9840,
+   "end_ms": 10380
+  },
+  {
+   "word": "놀러",
+   "start_ms": 10480,
+   "end_ms": 10920
+  },
+  {
+   "word": "와",
+   "start_ms": 11040,
+   "end_ms": 11140
+  },
+  {
+   "word": "무지개",
+   "start_ms": 11260,
+   "end_ms": 11860
+  },
+  {
+   "word": "마을로",
+   "start_ms": 11960,
+   "end_ms": 12440
+  },
+  {
+   "word": "모여라",
+   "start_ms": 12580,
+   "end_ms": 13240
+  },
+  {
+   "word": "나는",
+   "start_ms": 13400,
+   "end_ms": 13820
+  },
+  {
+   "word": "엘리,",
+   "start_ms": 14440,
+   "end_ms": 14780
+  },
+  {
+   "word": "아기",
+   "start_ms": 15200,
+   "end_ms": 15520
+  },
+  {
+   "word": "코끼리",
+   "start_ms": 15700,
+   "end_ms": 16720
+  },
+  {
+   "word": "아직",
+   "start_ms": 17720,
+   "end_ms": 18380
+  },
+  {
+   "word": "조금",
+   "start_ms": 18540,
+   "end_ms": 18980
+  },
+  {
+   "word": "부끄럽지만",
+   "start_ms": 19340,
+   "end_ms": 20940
+  },
+  {
+   "word": "내가",
+   "start_ms": 21700,
+   "end_ms": 22160
+  },
+  {
+   "word": "먼저",
+   "start_ms": 22680,
+   "end_ms": 23180
+  },
+  {
+   "word": "인사할게,",
+   "start_ms": 23600,
+   "end_ms": 24600
+  },
+  {
+   "word": "안녕!",
+   "start_ms": 24840,
+   "end_ms": 25440
+  },
+  {
+   "word": "안녕!",
+   "start_ms": 29980,
+   "end_ms": 29980
+  },
+  {
+   "word": "나는",
+   "start_ms": 30040,
+   "end_ms": 30500
+  },
+  {
+   "word": "메이,",
+   "start_ms": 31020,
+   "end_ms": 31540
+  },
+  {
+   "word": "몽실몽실",
+   "start_ms": 32060,
+   "end_ms": 33820
+  },
+  {
+   "word": "양",
+   "start_ms": 33880,
+   "end_ms": 34140
+  },
+  {
+   "word": "선생님",
+   "start_ms": 34400,
+   "end_ms": 35460
+  },
+  {
+   "word": "다",
+   "start_ms": 35980,
+   "end_ms": 36200
+  },
+  {
+   "word": "함께",
+   "start_ms": 36240,
+   "end_ms": 37000
+  },
+  {
+   "word": "배워",
+   "start_ms": 37360,
+   "end_ms": 38000
+  },
+  {
+   "word": "볼까요?",
+   "start_ms": 38080,
+   "end_ms": 38960
+  },
+  {
+   "word": "좋아요!",
+   "start_ms": 40720,
+   "end_ms": 42200
+  },
+  {
+   "word": "안녕",
+   "start_ms": 44840,
+   "end_ms": 45280
+  },
+  {
+   "word": "친구야",
+   "start_ms": 45340,
+   "end_ms": 46080
+  },
+  {
+   "word": "만나서",
+   "start_ms": 46160,
+   "end_ms": 46860
+  },
+  {
+   "word": "반가워",
+   "start_ms": 46940,
+   "end_ms": 47680
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 47720,
+   "end_ms": 48460
+  },
+  {
+   "word": "안녕",
+   "start_ms": 49080,
+   "end_ms": 49500
+  },
+  {
+   "word": "친구야",
+   "start_ms": 49540,
+   "end_ms": 50260
+  },
+  {
+   "word": "만나서",
+   "start_ms": 50320,
+   "end_ms": 51060
+  },
+  {
+   "word": "반가워",
+   "start_ms": 51120,
+   "end_ms": 51840
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 51880,
+   "end_ms": 52600
+  },
+  {
+   "word": "이름을",
+   "start_ms": 53200,
+   "end_ms": 53940
+  },
+  {
+   "word": "불러",
+   "start_ms": 53980,
+   "end_ms": 54440
+  },
+  {
+   "word": "주면",
+   "start_ms": 54500,
+   "end_ms": 55260
+  },
+  {
+   "word": "웃음꽃이",
+   "start_ms": 55320,
+   "end_ms": 56220
+  },
+  {
+   "word": "피어요",
+   "start_ms": 56360,
+   "end_ms": 57040
+  },
+  {
+   "word": "안녕",
+   "start_ms": 57440,
+   "end_ms": 57860
+  },
+  {
+   "word": "친구야",
+   "start_ms": 57900,
+   "end_ms": 58460
+  },
+  {
+   "word": "만나서",
+   "start_ms": 58920,
+   "end_ms": 59420
+  },
+  {
+   "word": "반가워",
+   "start_ms": 59560,
+   "end_ms": 60180
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 60240,
+   "end_ms": 60720
+  }
+ ],
+ "waveform_visual": null
+}
