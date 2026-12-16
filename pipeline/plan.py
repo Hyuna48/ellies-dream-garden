@@ -92,8 +92,11 @@ def summary_md(plan_id: str, p: SongPlan) -> str:
 def main(topic: str) -> Path:
     cfg = load_config()
     plan = make_plan(topic, cfg)
-    slug = re.sub(r"[^0-9A-Za-z가-힣]+", "-", topic).strip("-")[:30]
-    plan_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M") + "-" + slug
+    ep = re.match(r"\s*(\d+)\s*화", topic)
+    if ep:  # "3화 ..." 처럼 시작하면 짧은 ID ep03
+        plan_id = f"ep{int(ep.group(1)):02d}"
+    else:
+        plan_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
     out = ROOT / "plans" / f"{plan_id}.json"
     out.write_text(json.dumps({"id": plan_id, "status": "waiting_approval", "plan": plan.model_dump()}, ensure_ascii=False, indent=2), encoding="utf-8")
     (ROOT / "plans" / f"{plan_id}.md").write_text(summary_md(plan_id, plan), encoding="utf-8")
