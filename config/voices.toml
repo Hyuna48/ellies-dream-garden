@@ -1,10 +1,12 @@
+# 확정: ellie, jackie. 나머지(mei, rosie, lily, tori)는 더 어린 목소리로 다시 찾는 중
 # 캐릭터별 목소리 (ElevenLabs 공개 라이브러리, 어른 성우의 만화풍 목소리)
 # pitch: 노래 목소리 변환 시 음높이(반음). owner: 공개 라이브러리 소유자 ID
 [ellie]
-name = "Sol - Sweet, Cute, and Lovable"
-owner = "19227ef4c279fb40623d3c5f8d11a405788806b776e62942e165cb5f3cd4e902"
-voice_id = "rktThUwWbbFcs6j3LkWs"
-pitch = 3
+# 2026-12-16 현아 님 선택: 릴리 샘플 목소리를 엘리로
+name = "Duri - Gentle and cute"
+owner = "60a93f16d8253b840d670bd72c356851790395f4150373729204841a5efaef0d"
+voice_id = "gT64YmObGzsf52kf6Vpk"
+pitch = 2
 
 [mei]
 name = "Sloli - Warm & Friendly Korean"
@@ -25,6 +27,7 @@ voice_id = "gT64YmObGzsf52kf6Vpk"
 pitch = 2
 
 [jackie]
+# 2026-12-16 현아 님 선택: 후보 A
 name = "Suhee - Playful Korean Storyteller"
 owner = "3504321275df2abad94fcba7b933fbe7e025d2d09615c4c785f47d92f12e4e3e"
 voice_id = "bKbqe2b31tBqUD9G9wrr"
