@@ -1,0 +1,115 @@
+{
+  "id": "20261216-0439-양치-노래",
+  "status": "waiting_approval",
+  "plan": {
+    "topic": "양치 노래 - 치카치카 아침저녁",
+    "lesson_ko": "아침에 일어나서, 밤에 자기 전에 하루 두 번 이를 닦아요. 치약은 콩알만큼(3살 아래는 쌀알만큼) 짜고, 작은 원을 그리며 살살 구석구석 닦은 뒤 퉤 뱉고, 마지막은 어른이 확인해 줘요. 칫솔을 입에 물고 걷거나 뛰지 않아요.",
+    "chorus_ko": "치카치카 아침저녁 이를 닦아요",
+    "chorus_en": "Chika-chika, morning and night, we brush our teeth",
+    "hand_gestures": [
+      "치카치카: 주먹을 살짝 쥐고 입 앞에서 작은 원을 그리며 칫솔질 흉내 내기 (빈손으로만)",
+      "아침저녁: 한 손을 머리 위로 올려 해님을 만들었다가, 두 손바닥을 모아 볼에 대고 잠자는 모양 만들기"
+    ],
+    "lyrics_ko": "[1절]\n해님이 방긋 아침이 왔어요\n세수하고 칫솔을 쏙 꺼내요\n치약은 콩알만큼 조그맣게\n앞니도 어금니도 동글동글\n\n[후렴]\n치카치카 아침저녁 이를 닦아요\n치카치카 아침저녁 이를 닦아요\n살살 동글동글 노래 끝날 때까지\n치카치카 아침저녁 이를 닦아요\n\n[2절]\n달님이 졸린 밤이 왔어요\n자기 전에 한 번 더 닦아요\n위에도 아래도 안쪽도 살살\n퉤 뱉고 어른이랑 확인해요\n\n[후렴]\n치카치카 아침저녁 이를 닦아요\n치카치카 아침저녁 이를 닦아요\n살살 동글동글 노래 끝날 때까지\n치카치카 아침저녁 이를 닦아요",
+    "lyrics_en": "[Verse 1]\nThe sun is smiling, morning is here\nWash my face and take out my toothbrush\nJust a pea-sized bit of toothpaste\nFront teeth and back teeth, round and round\n\n[Chorus]\nChika-chika, morning and night, we brush our teeth\nChika-chika, morning and night, we brush our teeth\nGently, round and round, until the song is done\nChika-chika, morning and night, we brush our teeth\n\n[Verse 2]\nThe moon is sleepy, night is here\nBefore bed, we brush once more\nTop and bottom, inside too, gently\nSpit it out and check with a grown-up\n\n[Chorus]\nChika-chika, morning and night, we brush our teeth\nChika-chika, morning and night, we brush our teeth\nGently, round and round, until the song is done\nChika-chika, morning and night, we brush our teeth",
+    "music_prompt_en": "Original gentle children's song for toddlers, 92 BPM, bright major key, warm and calm mood. Soft ukulele strumming, light glockenspiel sparkles, mellow marimba, gentle shaker and soft hand claps. Warm friendly female lead vocal with a small cheerful children's chorus echoing the chorus line. Simple, repetitive, easy-to-sing melody with clear Korean diction. No sudden loud sounds, no heavy drums, no drops. Short soft instrumental interlude in the middle. Cozy, bedtime-friendly ending that slows down slightly.",
+    "characters": [
+      "엘리 Ellie",
+      "메이 Mei",
+      "로지 Rosie",
+      "릴리 Lily",
+      "재키 Jackie",
+      "토리 Tori"
+    ],
+    "scenes_long": [
+      {
+        "seconds": "0-5",
+        "action_ko": "무지개가 뜬 마을 오두막 앞. 엘리가 큰 귀를 살랑이며 화면을 향해 손(코)을 흔들고 인사한다. 옆에서 토리가 '안녕!' 하고 옹알인다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Ellie, a cute purple baby elephant, stands in front of a fairytale cottage with a windmill and a rainbow in the sky, gently waving her trunk at the viewer. Tori, a small yellow baby duckling with no clothes, waddles beside her and flaps her little wings happily. Calm, cozy atmosphere, slow camera."
+      },
+      {
+        "seconds": "5-12",
+        "action_ko": "저녁, 오두막 안. 딸기 케이크를 맛있게 먹은 엘리가 하품을 하며 양치 없이 침대로 가려 한다. 이가 끈적끈적해서 입을 오물거린다.",
+        "video_prompt_en": "3D animation, cozy evening inside a pastel cottage, warm lamp light. Ellie, a purple baby elephant, finishes a small strawberry cake at a wooden table, yawns sleepily and starts walking toward her soft bed, making a slightly uncomfortable face as if her teeth feel sticky. Gentle, calm mood."
+      },
+      {
+        "seconds": "12-20",
+        "action_ko": "양 선생님 메이가 들어와 가방에서 나뭇가지를 꺼내 엘리의 이를 가리키며 '이 사이에 음식이 남으면 이가 아플 수 있어요. 아침저녁으로 닦아요' 하고 차분히 설명한다. 엘리는 부끄러워 큰 귀로 얼굴을 가렸다가 살짝 웃는다.",
+        "video_prompt_en": "3D animation, warm evening light in a cozy cottage. Mei, a kind sheep teacher with a small satchel, pulls out a little wooden twig from her bag and gently points it toward Ellie's mouth like a pointer while explaining calmly. Ellie, a purple baby elephant, feels shy and covers her face with her big ears, then peeks out and smiles. Soft pastel colors, gentle atmosphere."
+      },
+      {
+        "seconds": "20-35",
+        "action_ko": "노래 시작. 다음 날 아침, 시냇물 옆 세면대. 친구들이 각자 칫솔을 든다. 재키가 장난으로 치약을 길게 짜자 메이가 나뭇가지로 콩알만 한 크기를 보여 준다. 재키가 '미안!' 하고 덜어 내어 제대로 짠다.",
+        "video_prompt_en": "3D animation, bright gentle morning, outdoor wooden washstand near a sparkling stream with a small wooden bridge and flower field. Ellie the purple baby elephant, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling each hold a small toothbrush. Jackie playfully squeezes a long line of toothpaste, then Mei the sheep teacher points with her twig at a tiny pea-sized dot of toothpaste. Jackie looks sorry, nods, and fixes it to a small pea-sized amount. Warm, soft, calm."
+      },
+      {
+        "seconds": "35-50",
+        "action_ko": "1절. 엘리가 세면대 앞에 가만히 서서 작은 원을 그리며 앞니와 어금니를 살살 닦는다. 친구들도 제자리에 서서 함께 닦는다.",
+        "video_prompt_en": "3D animation, soft morning sunlight, pastel colors. Ellie the purple baby elephant stands still at a wooden washstand and gently brushes her front teeth and back teeth in small circles, holding the toothbrush with her trunk. Rosie the bunny, Lily the baby deer and Jackie the fox stand still beside her brushing gently. Calm, happy expressions, slow gentle camera movement."
+      },
+      {
+        "seconds": "50-65",
+        "action_ko": "후렴 1. 양치를 마친 친구들이 꽃밭에서 빈손으로 '치카치카' 동작(입 앞에서 작은 원)과 '아침저녁' 동작(해님, 잠자는 손)을 하며 천천히 춤춘다.",
+        "video_prompt_en": "3D animation, flower field under a soft rainbow, windmill in the background, warm sunlight. Ellie the purple baby elephant, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling dance slowly with empty hands, making small circles in front of their mouths, then raising one arm like the sun and resting their cheeks on pressed-together palms like sleeping. Gentle, rhythmic, calm dance, no toothbrushes."
+      },
+      {
+        "seconds": "65-80",
+        "action_ko": "후렴 반복. 토리가 '치카!' 하고 따라 하며 날개로 동작을 흉내 낸다. 모두 웃으며 원을 그리며 걷는다.",
+        "video_prompt_en": "3D animation, pastel flower field, gentle breeze, butterflies. Tori, a tiny yellow baby duckling, copies the brushing gesture with her little wings near her beak and giggles. Ellie the purple baby elephant and friends walk slowly in a circle around her, smiling and repeating the gestures. Warm, soft, joyful but calm."
+      },
+      {
+        "seconds": "80-95",
+        "action_ko": "간주. 메이가 커다란 이 모형 앞에서 나뭇가지로 위, 아래, 안쪽, 혀까지 살살 닦는 순서를 짚어 준다. '닦을 때는 제자리에 서서 닦아요' 하며 걸어 다니지 않는 모습을 보여 준다.",
+        "video_prompt_en": "3D animation, cozy outdoor classroom under a big tree, soft sunlight. Mei, a kind sheep teacher, uses her small wooden twig to point at a large friendly tooth model, showing the top teeth, bottom teeth, inner sides and tongue in order. Ellie the purple baby elephant and friends sit on the grass listening and nodding. Then a short demonstration of Ellie standing still at the washstand while brushing. Calm, clear, gentle."
+      },
+      {
+        "seconds": "95-110",
+        "action_ko": "2절. 밤, 달님과 별이 뜬 오두막. 잠옷을 입은 엘리가 졸린 눈이지만 자기 전에 세면대에 가서 다시 이를 닦는다.",
+        "video_prompt_en": "3D animation, peaceful night, soft moonlight and twinkling stars over a pastel cottage and windmill. Inside, Ellie the purple baby elephant in cozy pajamas rubs her sleepy eyes, then stands still at a small bathroom sink and gently brushes her teeth top and bottom. Warm night lamp glow, very calm mood."
+      },
+      {
+        "seconds": "110-125",
+        "action_ko": "엘리가 '퉤' 하고 치약을 뱉고 물로 헹군다. 메이가 엘리의 이를 살펴보고 마무리로 살살 닦아 준 뒤 엄지를 세운다.",
+        "video_prompt_en": "3D animation, cozy bathroom with warm night light, pastel tiles. Ellie the purple baby elephant spits toothpaste into the sink and rinses with a small cup of water. Mei, the gentle sheep teacher, kneels beside her, looks at her teeth and helps finish brushing softly, then gives a warm thumbs-up. Ellie smiles showing clean shiny teeth. Gentle, reassuring atmosphere."
+      },
+      {
+        "seconds": "125-150",
+        "action_ko": "마지막 후렴. 잠옷 차림의 친구들이 별빛 아래 오두막 앞마당에서 빈손으로 손동작을 하며 천천히 춤추고, 반짝이는 웃음을 보여 준다.",
+        "video_prompt_en": "3D animation, soft starry night, glowing paper lanterns around a cottage yard, gentle moonlight. Ellie the purple baby elephant, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling, all in cozy pajamas, dance slowly with empty hands, making small circles in front of their mouths and resting cheeks on their palms. They smile showing clean teeth. Calm, sleepy, warm ending dance."
+      },
+      {
+        "seconds": "150-165",
+        "action_ko": "정리와 인사. 침대에 누운 엘리 옆에서 메이가 '아침에 한 번, 자기 전에 한 번! 치약은 콩알만큼, 3살 아래 친구는 쌀알만큼' 하고 정리한다. 엘리와 토리가 손을 흔들며 '잘 자요!' 인사한다.",
+        "video_prompt_en": "3D animation, cozy bedroom with soft moonlight through the window, pastel colors. Ellie the purple baby elephant lies tucked in a fluffy bed, Mei the sheep teacher sits beside her speaking softly, and Tori the yellow duckling snuggles on a small pillow. Ellie and Tori wave gently at the viewer to say goodnight. Slow fade, peaceful and warm."
+      }
+    ],
+    "shorts_hook_seconds": "50-80",
+    "metadata_ko": {
+      "title": "치카치카 아침저녁 🪥 양치 노래 | 엘리의 꿈의 정원 유아 동요",
+      "description": "엘리가 딸기 케이크를 먹고 양치 없이 자려고 해요! 메이 선생님과 함께 아침에 한 번, 자기 전에 한 번 이를 닦는 방법을 배워요. 치약은 콩알만큼(3살 아래는 쌀알만큼), 작은 원을 그리며 살살, 다 닦으면 퉤 뱉고 어른이랑 확인해요. 노래가 끝날 때까지 천천히 따라 닦아 보세요. 칫솔을 입에 물고 걷거나 뛰지 않도록 보호자가 함께해 주세요.",
+      "hashtags": [
+        "#양치노래",
+        "#치카치카",
+        "#유아동요",
+        "#생활습관동요",
+        "#엘리의꿈의정원",
+        "#어린이노래",
+        "#양치습관"
+      ]
+    },
+    "metadata_en": {
+      "title": "Chika-Chika Morning and Night 🪥 Tooth Brushing Song | Ellie's Dream Garden Kids Song",
+      "description": "Ellie wants to go to bed without brushing after eating strawberry cake! Learn with Teacher Mei to brush once in the morning and once before bed. Use a pea-sized bit of toothpaste (a rice-grain smear for under 3), brush gently in small circles, spit it out, and let a grown-up check. Brush along until the song ends! Parents, please make sure children stand still and never walk or run with a toothbrush in their mouth.",
+      "hashtags": [
+        "#BrushingTeethSong",
+        "#KidsSongs",
+        "#ToddlerSongs",
+        "#HealthyHabits",
+        "#EllieDreamGarden",
+        "#NurseryRhymes",
+        "#ToothBrushing"
+      ]
+    },
+    "safety_check": "오리지널 가사·멜로디로 기존 동요 차용 없음, 덤보(귀로 날기·서커스 모자)·밤비(스컹크 조합)·도널드 덕(세일러복) 요소 배제, 치약 양(3세 미만 쌀알·3~5세 콩알)과 하루 두 번 양치 등 사실 정보 확인, 춤 장면은 칫솔 없이 빈손으로만 하고 양치 중 걷거나 뛰지 않도록 연출함."
+  }
+}
