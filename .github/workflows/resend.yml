@@ -1,0 +1,20 @@
+name: 기획안 텔레그램 다시 보내기
+on:
+  workflow_dispatch:
+    inputs:
+      plan_id:
+        description: "plans 폴더의 기획안 ID"
+        required: true
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m pipeline.telegram send "plans/${{ inputs.plan_id }}.md"
