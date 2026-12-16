@@ -177,7 +177,7 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
     with open(ROOT / "config/voices.toml", "rb") as f:
         vcfg = tomllib.load(f)
     tag = "test1" if until_first_chorus else "full"
-    work = ROOT / "work" / plan_id / tag
+    work = ROOT / "assets" / "songs" / plan_id / f"src_{tag}"  # 중간 결과 저장: 다시 돌릴 때 재사용
     work.mkdir(parents=True, exist_ok=True)
     out_dir = ROOT / "assets" / "songs" / plan_id
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -187,8 +187,12 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
     for p, d in zip(parts, durs):
         print(p["speaker"], d, p["lines"])
     song = work / "song.mp3"
-    song.write_bytes(compose(parts, durs))
-    vocal, inst = separate(song, work)
+    if not song.exists():
+        song.write_bytes(compose(parts, durs))
+    vocal = next(iter((work / "stems").glob("vocal*")), None) if (work / "stems").exists() else None
+    inst = work / "instrumental.wav"
+    if not (vocal and inst.exists()):
+        vocal, inst = separate(song, work)
     ensure_voices(vcfg)
 
     pieces, t = [], 4000
@@ -199,7 +203,8 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
             names = vcfg["all"]["mix"] if p["speaker"] == "all" else [p["speaker"]]
             for name in names:
                 o = work / f"seg{i:02d}_{name}.mp3"
-                convert(seg, vcfg[name], o)
+                if not o.exists():
+                    convert(seg, vcfg[name], o)
                 pieces.append((o, t, 1.0 / (len(names) ** 0.5)))
         t += d
     args, filt = ["-i", str(inst)], []
