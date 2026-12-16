@@ -17,14 +17,22 @@ OFFSET_FILE = ROOT / "plans" / ".telegram_offset"
 
 
 def call(method: str, **params):
-    r = requests.post(API.format(token=os.environ["TELEGRAM_BOT_TOKEN"], method=method), json=params, timeout=30)
-    r.raise_for_status()
-    return r.json()["result"]
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    r = requests.post(API.format(token=token, method=method), json=params, timeout=30)
+    body = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+    if not body.get("ok"):
+        # 토큰이 로그에 남지 않도록 텔레그램의 설명만 출력
+        raise SystemExit(f"텔레그램 {method} 실패 ({r.status_code}): {body.get('description', r.text[:200])}")
+    return body["result"]
+
+
+def chat_id() -> str:
+    return os.environ["TELEGRAM_CHAT_ID"].strip()
 
 
 def send(text: str) -> None:
     for i in range(0, len(text), 4000):
-        call("sendMessage", chat_id=os.environ["TELEGRAM_CHAT_ID"], text=text[i:i + 4000])
+        call("sendMessage", chat_id=chat_id(), text=text[i:i + 4000])
 
 
 def check() -> list[str]:
@@ -34,7 +42,7 @@ def check() -> list[str]:
     for upd in call("getUpdates", offset=offset, timeout=0):
         offset = upd["update_id"] + 1
         msg = upd.get("message") or {}
-        if str(msg.get("chat", {}).get("id")) != os.environ["TELEGRAM_CHAT_ID"]:
+        if str(msg.get("chat", {}).get("id")) != chat_id():
             continue
         parts = (msg.get("text") or "").strip().split(maxsplit=2)
         if len(parts) < 2 or parts[0] not in ("/approve", "/revise"):
