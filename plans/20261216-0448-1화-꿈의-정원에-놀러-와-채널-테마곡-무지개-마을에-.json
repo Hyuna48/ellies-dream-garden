@@ -1,0 +1,117 @@
+{
+  "id": "20261216-0448-1화-꿈의-정원에-놀러-와-채널-테마곡-무지개-마을에-",
+  "status": "waiting_approval",
+  "plan": {
+    "topic": "1화 꿈의 정원에 놀러 와 (채널 테마곡) - 무지개 마을 여섯 친구의 인사와 자기소개",
+    "lesson_ko": "친구의 이름을 알고 불러 주며 손을 흔들어 반갑게 인사하기",
+    "chorus_ko": "안녕 친구야 반가워 짝짝!",
+    "chorus_en": "Hello, friend! Nice to meet you! Clap clap!",
+    "hand_gestures": [
+      "'안녕 친구야'에서 한 손을 얼굴 옆에 들고 좌우로 천천히 흔들기",
+      "'짝짝'에서 가슴 앞에서 박수 두 번 치기"
+    ],
+    "lyrics_ko": "[1절]\n꿈의 정원에 놀러 와\n무지개 마을 모여라\n나는 메이, 양 선생님\n나뭇가지로 하나, 둘\n나는 로지, 깡충 토끼\n너의 이름은 뭐니?\n나는 릴리, 아기 사슴\n만나서 정말 반가워\n\n[후렴]\n안녕 친구야 반가워 짝짝!\n안녕 친구야 반가워 짝짝!\n이름 불러 주면 웃음꽃이 피어요\n안녕 친구야 반가워 짝짝!\n\n[2절]\n나는 재키, 살랑살랑 여우\n장난꾸러기지만 친절해\n토리! 토리! 안뇽! (토리 옹알이)\n작은 날개 파닥 인사해\n나는... 엘리... (작은 목소리)\n부끄러워 귀로 쏙\n친구들이 \"엘리!\" 불러 주니\n귀를 살짝 열고 \"안녕!\"\n\n[후렴]\n안녕 친구야 반가워 짝짝!\n안녕 친구야 반가워 짝짝!\n이름 불러 주면 웃음꽃이 피어요\n안녕 친구야 반가워 짝짝!",
+    "lyrics_en": "[Verse 1]\nCome and play in the Dream Garden\nGather in the rainbow village\nI'm Mei, the sheep teacher\nWith my little branch, one, two\nI'm Rosie, the hopping bunny\nWhat's your name?\nI'm Lily, the baby deer\nSo happy to meet you\n\n[Chorus]\nHello, friend! Nice to meet you! Clap clap!\nHello, friend! Nice to meet you! Clap clap!\nWhen you call my name, smiles bloom like flowers\nHello, friend! Nice to meet you! Clap clap!\n\n[Verse 2]\nI'm Jackie, the swishy-tail fox\nI'm playful, but I'm kind\nTori! Tori! Hewwo! (Tori babbles)\nFlapping little wings to say hi\nI'm... Ellie... (in a small voice)\nSo shy, I hide behind my ears\nMy friends call out \"Ellie!\"\nI peek out from my ears and say \"Hello!\"\n\n[Chorus]\nHello, friend! Nice to meet you! Clap clap!\nHello, friend! Nice to meet you! Clap clap!\nWhen you call my name, smiles bloom like flowers\nHello, friend! Nice to meet you! Clap clap!",
+    "music_prompt_en": "Original gentle children's theme song for toddlers, 100 BPM, bright major key, warm and cozy mood. Soft ukulele strumming, light glockenspiel melody, mellow piano chords, gentle shaker and soft hand claps on the 'clap clap' beats. Friendly female lead vocal with a small warm children's choir on the chorus, simple sing-along melody with a short repetitive hook, call-and-response feel for name introductions. Quiet, shy, softer dynamic for the elephant's verse lines, then a warm swell on the final chorus. No loud drums, no sudden sound effects, calm and smooth arrangement, about 2 minutes 45 seconds.",
+    "characters": [
+      "엘리 Ellie (보라색 아기 코끼리)",
+      "메이 Mei (양 선생님)",
+      "로지 Rosie (토끼)",
+      "릴리 Lily (아기 사슴)",
+      "재키 Jackie (여우)",
+      "토리 Tori (노란 아기 오리)"
+    ],
+    "scenes_long": [
+      {
+        "seconds": "0-5",
+        "action_ko": "무지개가 뜬 마을 전경. 메이가 꽃밭 앞에서 화면을 향해 손을 흔들며 \"꿈의 정원에 온 걸 환영해요!\" 하고 인사한다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. A gentle rainbow arches over a fairytale village with cozy cottages, a slowly turning windmill, a wooden bridge over a sparkling stream and a flower field. Mei, a kind fluffy white sheep teacher with a small satchel bag, stands in the flower field and waves warmly toward the camera with a friendly smile. Slow, calm camera push-in."
+      },
+      {
+        "seconds": "5-20",
+        "action_ko": "나무다리 옆에 친구들이 하나둘 모이지만 서로 이름을 몰라 머뭇거린다. 엘리는 부끄러워 큰 귀로 얼굴을 가리고, 토리는 \"누구?\" 하고 고개를 갸웃. 메이가 가방에서 나뭇가지를 꺼내 \"우리 서로 이름을 알아볼까요?\" 하고 제안한다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Beside a wooden bridge over a gentle stream, Rosie the bunny, Lily the baby deer, Jackie the fox, Tori the small yellow duckling and Ellie the purple baby elephant arrive one by one and stand a little apart, looking at each other curiously and hesitantly. Ellie shyly covers her face with her big soft ears. Tori tilts her head with a puzzled look. Mei the sheep teacher gently pulls a small wooden twig from her satchel bag and holds it up with an encouraging smile. Calm, slow pacing."
+      },
+      {
+        "seconds": "20-35",
+        "action_ko": "노래 시작. 꽃밭으로 모두 모여 둥글게 선다. 메이가 나뭇가지로 하늘의 무지개를 가리킨 뒤 자기를 가리키며 \"나는 메이\" 소개하고 나뭇가지로 하나, 둘 박자를 맞춘다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. All six friends gather in a circle in a colorful flower field under a rainbow. Mei the sheep teacher points her small wooden twig gently up at the rainbow, then places a hoof on her chest to introduce herself, and softly taps the twig in the air to a slow beat, one, two. Friends sway side to side happily. Smooth gentle camera movement."
+      },
+      {
+        "seconds": "35-50",
+        "action_ko": "메이가 나뭇가지로 로지를 가리키자 로지가 깡충 뛰며 자기소개, 엘리에게 \"너의 이름은 뭐니?\" 묻는 몸짓. 이어 릴리가 앞으로 나와 살짝 고개 숙여 인사하며 \"만나서 반가워\".",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Mei the sheep gently points her wooden twig toward Rosie the bunny. Rosie hops softly in place, introduces herself with a bright smile, then turns and tilts her head toward Ellie the purple baby elephant as if asking her name. Next, Lily the baby deer steps forward on delicate legs and gives a small polite bow with a warm smile. Flower field and windmill in the background, calm pacing."
+      },
+      {
+        "seconds": "50-65",
+        "action_ko": "첫 후렴. 모두 손을 얼굴 옆에서 흔들며 \"안녕 친구야 반가워\", 박수 두 번 \"짝짝\". 화면 앞 아이들도 따라 할 수 있게 정면 구도로 천천히 반복.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. All six friends stand in a row facing the camera in the flower field: Ellie the purple baby elephant, Mei the sheep, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling. Together they slowly wave one hand beside their faces, then clap twice in front of their chests, repeating the simple motion in rhythm. Ellie waves a little shyly. Front-facing, steady camera, easy for toddlers to follow."
+      },
+      {
+        "seconds": "65-80",
+        "action_ko": "2절. 재키가 꼬리를 살랑살랑 흔들며 등장, 장난스럽게 로지 뒤에서 \"까꿍\" 하다가 로지가 놀라자 바로 \"미안해\" 하고 웃으며 악수하고 자기소개한다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Jackie the friendly orange fox swishes his fluffy tail playfully and gently peeks out from behind Rosie the bunny in a playful way. Rosie blinks in surprise, and Jackie immediately puts a paw on his chest with an apologetic kind smile, then offers a friendly paw shake. Rosie smiles and shakes his paw. Jackie then introduces himself happily. Cottage and stream in the background, calm pacing."
+      },
+      {
+        "seconds": "80-95",
+        "action_ko": "토리가 뒤뚱뒤뚱 나와 작은 날개를 파닥이며 \"토리! 토리! 안뇽!\" 옹알이로 인사. 친구들이 \"안녕, 토리!\" 하고 이름을 불러 주자 토리가 신나서 빙글 돈다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Tori, a tiny fluffy yellow duckling with no clothes, waddles forward in the flower field and flaps her little wings while babbling a cheerful greeting. The friends wave gently and call her name. Tori happily spins around once in place with a big joyful smile. Butterflies drift slowly nearby, soft gentle movement."
+      },
+      {
+        "seconds": "95-110",
+        "action_ko": "엘리 차례. 엘리가 작은 목소리로 \"나는... 엘리...\" 하고 부끄러워 귀로 얼굴을 가린다. 친구들이 다정하게 \"엘리!\" 하고 이름을 불러 주자, 엘리가 귀를 살짝 열고 미소 지으며 손을 흔들어 \"안녕!\"",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Ellie, a small purple baby elephant with big soft ears, stands in the middle of the circle and shyly whispers her introduction, then covers her face with her big ears. The friends, Mei the sheep, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling, lean in kindly and call her name with warm smiles. Ellie slowly opens her ears, peeks out, smiles brightly and waves hello. Ellie keeps her feet on the ground. Tender, calm close-up."
+      },
+      {
+        "seconds": "110-125",
+        "action_ko": "두 번째 후렴. 엘리가 앞줄 가운데에서 자신 있게 손 흔들기와 박수 두 번을 함께 한다. 꽃잎이 천천히 흩날린다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. Ellie the purple baby elephant now stands confidently in the center front, with Mei the sheep, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling beside her. Everyone slowly waves a hand beside their face, then claps twice in front of their chest, repeating in rhythm. Soft flower petals float down gently. Front-facing steady camera."
+      },
+      {
+        "seconds": "125-140",
+        "action_ko": "후렴 반복하며 여섯 친구가 손을 잡고 천천히 원을 그리며 돈다. 서로 눈을 맞추며 친구 이름을 하나씩 부르는 입 모양.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. The six friends, Ellie the purple baby elephant, Mei the sheep, Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling, hold hands and slowly walk in a circle in the flower field, smiling and looking at each other warmly as they call each other's names. A windmill turns slowly and a rainbow glows softly in the sky. Wide, gentle overhead camera."
+      },
+      {
+        "seconds": "140-150",
+        "action_ko": "노래 마무리. 모두 멈춰서 함께 마지막 \"짝짝!\" 박수를 치고 서로 마주 보며 웃는다.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm sunlight. The six friends stop their circle, face each other and clap twice together at the same time, then share warm smiles. Ellie the purple baby elephant giggles softly, Tori the yellow duckling flaps her wings happily. Soft afternoon light over the flower field, calm ending pose."
+      },
+      {
+        "seconds": "150-165",
+        "action_ko": "정리와 인사. 메이가 나뭇가지를 들고 \"친구 이름을 불러 주면 마음이 따뜻해져요. 영어로 '안녕'은 hello!\" 하고 알려 준다. 친구들이 \"헬로!\" 따라 하고, 토리도 \"헬로!\" 옹알이. 엘리가 화면을 향해 손을 흔들며 \"다음에 또 만나요, hello!\" 인사.",
+        "video_prompt_en": "3D animation, soft pastel colors, warm golden sunlight. Mei the sheep teacher holds her small wooden twig and speaks gently to the camera, teaching a new word. Rosie the bunny, Lily the baby deer, Jackie the fox and Tori the yellow duckling repeat the word happily, Tori babbling cutely. Ellie the purple baby elephant steps forward and waves warmly at the camera with a big smile. The rainbow village with cottages, windmill and wooden bridge glows softly behind them. Slow calm camera pull-back."
+      }
+    ],
+    "shorts_hook_seconds": "95-140",
+    "metadata_ko": {
+      "title": "꿈의 정원에 놀러 와 🌈 친구 이름 부르며 안녕! | 인사 동요 율동 | 엘리의 꿈의 정원 1화",
+      "description": "무지개 마을에 여섯 친구가 모였어요! 부끄럼쟁이 아기 코끼리 엘리, 양 선생님 메이, 토끼 로지, 아기 사슴 릴리, 여우 재키, 아기 오리 토리가 한 명씩 자기소개를 해요. \"안녕 친구야 반가워 짝짝!\" 손 흔들고 박수 두 번, 함께 따라 해 보아요. 친구 이름을 불러 주며 반갑게 인사하는 법을 배우고, 마지막엔 영어 단어 hello도 말해 봐요. 2~5세 아이를 위한 차분하고 따뜻한 율동 동요입니다.",
+      "hashtags": [
+        "#엘리의꿈의정원",
+        "#인사동요",
+        "#율동동요",
+        "#유아동요",
+        "#자기소개노래",
+        "#안녕",
+        "#hello",
+        "#어린이노래"
+      ]
+    },
+    "metadata_en": {
+      "title": "Come Play in the Dream Garden 🌈 Hello Song for Kids | Name & Greeting Dance | Ellie's Dream Garden Ep.1",
+      "description": "Six friends gather in the rainbow village! Shy baby elephant Ellie, Mei the sheep teacher, Rosie the bunny, Lily the baby deer, Jackie the fox and baby duckling Tori introduce themselves one by one. Sing along: \"Hello, friend! Nice to meet you! Clap clap!\" Wave your hand and clap twice together. Learn to call friends by name and greet them warmly, and practice the word \"hello\" at the end. A calm, cozy sing-and-dance song for ages 2 to 5.",
+      "hashtags": [
+        "#EllieDreamGarden",
+        "#HelloSong",
+        "#KidsSongs",
+        "#NurseryRhymes",
+        "#ToddlerDance",
+        "#GreetingSong",
+        "#LearnEnglish",
+        "#PreschoolMusic"
+      ]
+    },
+    "safety_check": "오리지널 가사·멜로디만 사용, 기존 동요 차용 없음; 엘리는 귀로 얼굴만 가리고 날지 않으며 서커스 모자 없음, 토리 세일러복 없이 맨몸, 스컹크 미등장으로 밤비 조합 회피; 위험 행동·빠른 컷·번쩍임·큰 소리 없음, 부모 미등장, hello 뜻 정확."
+  }
+}
