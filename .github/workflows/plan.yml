@@ -4,8 +4,16 @@ on:
     inputs:
       topic:
         description: "에피소드 주제 (예: 양치 노래)"
-        required: true
-        default: "양치 노래"
+        required: false
+        default: ""
+      revise_id:
+        description: "수정할 기획안 ID (예: ep01). 비우면 새 기획안"
+        required: false
+        default: ""
+      revise_note:
+        description: "수정 요청 내용"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -22,6 +30,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TOPIC: ${{ inputs.topic }}
+          REVISE_ID: ${{ inputs.revise_id }}
+          REVISE_NOTE: ${{ inputs.revise_note }}
         run: echo "id=$(python -m pipeline.plan "$TOPIC")" >> "$GITHUB_OUTPUT"
       - name: 기획안 저장
         run: |

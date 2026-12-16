@@ -54,12 +54,13 @@ def check() -> list[str]:
         data = json.loads(path.read_text(encoding="utf-8"))
         if parts[0] == "/approve":
             data["status"] = "approved"
-            approved.append(parts[1])
+            approved.append("approve:" + parts[1])
             send(f"✅ {parts[1]} 승인됨. 제작을 시작할게요.")
         else:
             data["status"] = "revise_requested"
             data["revision_note"] = parts[2] if len(parts) > 2 else ""
-            send(f"✏️ {parts[1]} 수정 요청을 받았어요.")
+            approved.append("revise:" + parts[1])
+            send(f"✏️ {parts[1]} 수정 요청을 받았어요. 새 기획안을 만들어 보내 드릴게요.")
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     OFFSET_FILE.write_text(str(offset))
     return approved

@@ -60,15 +60,21 @@ def system_prompt() -> str:
     )
 
 
-def make_plan(topic: str, cfg: dict) -> SongPlan:
+def make_plan(topic: str, cfg: dict, previous: dict | None = None, note: str = "") -> SongPlan:
     import anthropic
+
+    ask = f"주제: {topic}\n대상: {cfg['channel']['target_age']}\n새 에피소드 기획안을 만들어 주세요."
+    if previous:
+        ask = (f"아래는 이전 기획안입니다.\n{json.dumps(previous, ensure_ascii=False)}\n\n"
+               f"담당자의 수정 요청: {note}\n\n요청을 반영해 기획안 전체를 다시 써 주세요. "
+               "요청과 관계없는 좋은 부분은 유지하세요.")
 
     client = anthropic.Anthropic()
     resp = client.beta.messages.parse(
         model=cfg["plan"]["model"],
         max_tokens=16000,
         system=system_prompt(),
-        messages=[{"role": "user", "content": f"주제: {topic}\n대상: {cfg['channel']['target_age']}\n새 에피소드 기획안을 만들어 주세요."}],
+        messages=[{"role": "user", "content": ask}],
         output_format=SongPlan,
         betas=BETAS,
         fallbacks="default",
@@ -89,20 +95,29 @@ def summary_md(plan_id: str, p: SongPlan) -> str:
     )
 
 
-def main(topic: str) -> Path:
+def main(topic: str, revise_id: str = "", note: str = "") -> Path:
     cfg = load_config()
-    plan = make_plan(topic, cfg)
-    ep = re.match(r"\s*(\d+)\s*화", topic)
-    if ep:  # "3화 ..." 처럼 시작하면 짧은 ID ep03
-        plan_id = f"ep{int(ep.group(1)):02d}"
+    history = []
+    if revise_id:  # 기존 기획안 수정
+        plan_id = revise_id
+        old = json.loads((ROOT / "plans" / f"{plan_id}.json").read_text(encoding="utf-8"))
+        note = note or old.get("revision_note", "")
+        history = old.get("history", []) + [{"plan": old["plan"], "note": note}]
+        plan = make_plan(old["plan"]["topic"], cfg, previous=old["plan"], note=note)
     else:
-        plan_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
+        plan = make_plan(topic, cfg)
+        ep = re.match(r"\s*(\d+)\s*화", topic)
+        if ep:  # "3화 ..." 처럼 시작하면 짧은 ID ep03
+            plan_id = f"ep{int(ep.group(1)):02d}"
+        else:
+            plan_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
     out = ROOT / "plans" / f"{plan_id}.json"
-    out.write_text(json.dumps({"id": plan_id, "status": "waiting_approval", "plan": plan.model_dump()}, ensure_ascii=False, indent=2), encoding="utf-8")
+    out.write_text(json.dumps({"id": plan_id, "status": "waiting_approval", "plan": plan.model_dump(), "history": history}, ensure_ascii=False, indent=2), encoding="utf-8")
     (ROOT / "plans" / f"{plan_id}.md").write_text(summary_md(plan_id, plan), encoding="utf-8")
     print(plan_id)
     return out
 
 
 if __name__ == "__main__":
-    main(" ".join(sys.argv[1:]) or "양치 노래")
+    import os
+    main(" ".join(sys.argv[1:]), os.environ.get("REVISE_ID", "").strip(), os.environ.get("REVISE_NOTE", "").strip())
