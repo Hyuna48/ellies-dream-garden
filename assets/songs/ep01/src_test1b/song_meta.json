@@ -1,0 +1,671 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]\n{short bright instrumental}",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[1절]\n{everyone sings together}\n꿈의 정원에 놀러 와\n무지개 마을로 모여라",
+    "duration_ms": 9200,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[1절]\n{solo, clear sweet voice}\n나는 엘리, 아기 코끼리\n아직 조금 부끄럽지만\n내가 먼저 인사할게, 안녕!",
+    "duration_ms": 13800,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[1절]\n{everyone sings together}\n안녕!",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[1절]\n{solo, clear sweet voice}\n나는 메이, 몽실몽실 양 선생님\n다 함께 배워 볼까요?",
+    "duration_ms": 9200,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[1절]\n{everyone sings together}\n좋아요!",
+    "duration_ms": 3000,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[후렴]\n{everyone sings together}\n안녕 친구야 만나서 반가워 짝짝!\n안녕 친구야 만나서 반가워 짝짝!\n이름을 불러 주면 웃음꽃이 피어요\n안녕 친구야 만나서 반가워 짝짝!",
+    "duration_ms": 18400,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]\n{short happy ending}",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "Korean nursery rhyme for toddlers",
+     "very simple catchy repetitive melody in a narrow note range",
+     "classic children's song feel",
+     "major key",
+     "around 108 bpm",
+     "clear, pure, sweet bright female vocal, innocent and cheerful",
+     "glockenspiel",
+     "ukulele",
+     "soft toy piano",
+     "light hand claps",
+     "warm and gentle"
+    ],
+    "negative_styles": [
+     "male vocals",
+     "deep voice",
+     "rap",
+     "autotune",
+     "complex melody",
+     "jazz chords",
+     "minor key",
+     "sad",
+     "dark",
+     "heavy drums",
+     "EDM",
+     "screaming",
+     "distortion"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{short",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "bright",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "instrumental}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "{everyone",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "sings",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "together}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "꿈의",
+   "start_ms": 5000,
+   "end_ms": 5460
+  },
+  {
+   "word": "정원에",
+   "start_ms": 5640,
+   "end_ms": 7160
+  },
+  {
+   "word": "놀러",
+   "start_ms": 7280,
+   "end_ms": 8260
+  },
+  {
+   "word": "와",
+   "start_ms": 8460,
+   "end_ms": 8600
+  },
+  {
+   "word": "무지개",
+   "start_ms": 9520,
+   "end_ms": 10500
+  },
+  {
+   "word": "마을로",
+   "start_ms": 10640,
+   "end_ms": 11600
+  },
+  {
+   "word": "모여라",
+   "start_ms": 11800,
+   "end_ms": 13140
+  },
+  {
+   "word": "{solo,",
+   "start_ms": 13140,
+   "end_ms": 13140
+  },
+  {
+   "word": "clear",
+   "start_ms": 13140,
+   "end_ms": 13140
+  },
+  {
+   "word": "sweet",
+   "start_ms": 13140,
+   "end_ms": 13140
+  },
+  {
+   "word": "voice}",
+   "start_ms": 13140,
+   "end_ms": 13140
+  },
+  {
+   "word": "나는",
+   "start_ms": 13980,
+   "end_ms": 14640
+  },
+  {
+   "word": "엘리,",
+   "start_ms": 14860,
+   "end_ms": 15240
+  },
+  {
+   "word": "아기",
+   "start_ms": 15640,
+   "end_ms": 16000
+  },
+  {
+   "word": "코끼리",
+   "start_ms": 16219,
+   "end_ms": 17260
+  },
+  {
+   "word": "아직",
+   "start_ms": 18400,
+   "end_ms": 19060
+  },
+  {
+   "word": "조금",
+   "start_ms": 19260,
+   "end_ms": 19940
+  },
+  {
+   "word": "부끄럽지만",
+   "start_ms": 20080,
+   "end_ms": 22140
+  },
+  {
+   "word": "내가",
+   "start_ms": 22840,
+   "end_ms": 23280
+  },
+  {
+   "word": "먼저",
+   "start_ms": 23380,
+   "end_ms": 23860
+  },
+  {
+   "word": "인사할게,",
+   "start_ms": 24040,
+   "end_ms": 25440
+  },
+  {
+   "word": "안녕!",
+   "start_ms": 25600,
+   "end_ms": 26580
+  },
+  {
+   "word": "{everyone",
+   "start_ms": 26580,
+   "end_ms": 26580
+  },
+  {
+   "word": "sings",
+   "start_ms": 26580,
+   "end_ms": 26580
+  },
+  {
+   "word": "together}",
+   "start_ms": 26580,
+   "end_ms": 26580
+  },
+  {
+   "word": "안녕!",
+   "start_ms": 27400,
+   "end_ms": 28300
+  },
+  {
+   "word": "{solo,",
+   "start_ms": 28300,
+   "end_ms": 28300
+  },
+  {
+   "word": "clear",
+   "start_ms": 28300,
+   "end_ms": 28300
+  },
+  {
+   "word": "sweet",
+   "start_ms": 28300,
+   "end_ms": 28300
+  },
+  {
+   "word": "voice}",
+   "start_ms": 28300,
+   "end_ms": 28300
+  },
+  {
+   "word": "나는",
+   "start_ms": 31480,
+   "end_ms": 32140
+  },
+  {
+   "word": "메이,",
+   "start_ms": 32299,
+   "end_ms": 32680
+  },
+  {
+   "word": "몽실몽실",
+   "start_ms": 32960,
+   "end_ms": 33860
+  },
+  {
+   "word": "양",
+   "start_ms": 34140,
+   "end_ms": 34380
+  },
+  {
+   "word": "선생님",
+   "start_ms": 34600,
+   "end_ms": 35040
+  },
+  {
+   "word": "다",
+   "start_ms": 36120,
+   "end_ms": 36340
+  },
+  {
+   "word": "함께",
+   "start_ms": 36940,
+   "end_ms": 37180
+  },
+  {
+   "word": "배워",
+   "start_ms": 37320,
+   "end_ms": 38260
+  },
+  {
+   "word": "볼까요?",
+   "start_ms": 38380,
+   "end_ms": 39900
+  },
+  {
+   "word": "{everyone",
+   "start_ms": 39900,
+   "end_ms": 39900
+  },
+  {
+   "word": "sings",
+   "start_ms": 39900,
+   "end_ms": 39900
+  },
+  {
+   "word": "together}",
+   "start_ms": 39900,
+   "end_ms": 39900
+  },
+  {
+   "word": "좋아요!",
+   "start_ms": 40540,
+   "end_ms": 42100
+  },
+  {
+   "word": "{everyone",
+   "start_ms": 42100,
+   "end_ms": 42100
+  },
+  {
+   "word": "sings",
+   "start_ms": 42100,
+   "end_ms": 42100
+  },
+  {
+   "word": "together}",
+   "start_ms": 42100,
+   "end_ms": 42100
+  },
+  {
+   "word": "안녕",
+   "start_ms": 42640,
+   "end_ms": 43020
+  },
+  {
+   "word": "친구야",
+   "start_ms": 43080,
+   "end_ms": 43820
+  },
+  {
+   "word": "만나서",
+   "start_ms": 43920,
+   "end_ms": 44920
+  },
+  {
+   "word": "반가워",
+   "start_ms": 45020,
+   "end_ms": 45920
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 46100,
+   "end_ms": 46840
+  },
+  {
+   "word": "안녕",
+   "start_ms": 46960,
+   "end_ms": 47400
+  },
+  {
+   "word": "친구야",
+   "start_ms": 47500,
+   "end_ms": 48280
+  },
+  {
+   "word": "만나서",
+   "start_ms": 48340,
+   "end_ms": 49360
+  },
+  {
+   "word": "반가워",
+   "start_ms": 49460,
+   "end_ms": 50400
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 50540,
+   "end_ms": 51320
+  },
+  {
+   "word": "이름을",
+   "start_ms": 51700,
+   "end_ms": 52720
+  },
+  {
+   "word": "불러",
+   "start_ms": 52800,
+   "end_ms": 53280
+  },
+  {
+   "word": "주면",
+   "start_ms": 53360,
+   "end_ms": 53920
+  },
+  {
+   "word": "웃음꽃이",
+   "start_ms": 54160,
+   "end_ms": 54840
+  },
+  {
+   "word": "피어요",
+   "start_ms": 55020,
+   "end_ms": 55540
+  },
+  {
+   "word": "안녕",
+   "start_ms": 55900,
+   "end_ms": 56340
+  },
+  {
+   "word": "친구야",
+   "start_ms": 56380,
+   "end_ms": 57160
+  },
+  {
+   "word": "만나서",
+   "start_ms": 57240,
+   "end_ms": 58280
+  },
+  {
+   "word": "반가워",
+   "start_ms": 58400,
+   "end_ms": 59280
+  },
+  {
+   "word": "짝짝!",
+   "start_ms": 59440,
+   "end_ms": 60260
+  },
+  {
+   "word": "{short",
+   "start_ms": 60260,
+   "end_ms": 60260
+  },
+  {
+   "word": "happy",
+   "start_ms": 60260,
+   "end_ms": 60260
+  },
+  {
+   "word": "ending}",
+   "start_ms": 60260,
+   "end_ms": 60260
+  }
+ ],
+ "waveform_visual": null
+}
