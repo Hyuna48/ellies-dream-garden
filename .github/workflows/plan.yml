@@ -43,7 +43,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add plans
           git commit -m "기획안: ${{ steps.plan.outputs.id }}"
-          git push
+          git pull --rebase -q && git push
       - name: 텔레그램으로 승인 요청
         if: ${{ inputs.send_telegram != false }}
         env:
