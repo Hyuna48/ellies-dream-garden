@@ -95,7 +95,7 @@ def durations(parts):
     return out
 
 
-def compose(parts, durs) -> bytes:
+def compose(parts, durs) -> tuple[bytes, dict]:
     secs = [{"section_name": "Intro", "positive_local_styles": ["short bright instrumental intro"],
              "negative_local_styles": [], "duration_ms": 4000, "lines": []}]
     for i, (p, d) in enumerate(zip(parts, durs)):
@@ -110,10 +110,76 @@ def compose(parts, durs) -> bytes:
                  "negative_local_styles": [], "duration_ms": 4000, "lines": []})
     body = {"model_id": "music_v1", "respect_sections_durations": True,
             "composition_plan": {"positive_global_styles": STYLES, "negative_global_styles": NEG, "sections": secs}}
-    r = requests.post(f"{BASE}/music", params={"output_format": "mp3_44100_192"}, json=body, headers=H(), timeout=900)
+    body["with_timestamps"] = True
+    r = requests.post(f"{BASE}/music/detailed", params={"output_format": "mp3_44100_192"}, json=body,
+                      headers=H(), timeout=900)
     if r.status_code != 200:
         raise SystemExit(f"노래 생성 오류 {r.status_code}: {r.text[:500]}")
-    return r.content
+    return split_multipart(r)
+
+
+def split_multipart(r) -> tuple[bytes, dict]:
+    """multipart/mixed 응답에서 오디오와 JSON 메타데이터를 꺼낸다."""
+    from email.parser import BytesParser
+    from email.policy import default
+    ctype = r.headers.get("content-type", "")
+    msg = BytesParser(policy=default).parsebytes(b"Content-Type: " + ctype.encode() + b"\r\n\r\n" + r.content)
+    audio, meta = b"", {}
+    for part in msg.iter_parts():
+        payload = part.get_payload(decode=True) or b""
+        if part.get_content_type() == "application/json" or payload[:1] in (b"{", b"["):
+            meta = json.loads(payload)
+        else:
+            audio = payload
+    if not audio:
+        raise SystemExit(f"오디오를 찾지 못했어요. content-type={ctype}")
+    return audio, meta
+
+
+def find_words(obj) -> list[dict]:
+    """메타데이터 어딘가의 [{text/word, start, end}] 목록을 찾는다."""
+    if isinstance(obj, list) and obj and isinstance(obj[0], dict):
+        keys = set(obj[0])
+        tk = next((k for k in ("word", "text") if k in keys), None)
+        sk = next((k for k in ("start_ms", "start", "start_time", "startMs") if k in keys), None)
+        ek = next((k for k in ("end_ms", "end", "end_time", "endMs") if k in keys), None)
+        if tk and sk and ek:
+            scale = 1 if "ms" in sk.lower() else 1000
+            return [{"w": str(o[tk]), "s": float(o[sk]) * scale, "e": float(o[ek]) * scale} for o in obj]
+    if isinstance(obj, dict):
+        for v in obj.values():
+            got = find_words(v)
+            if got:
+                return got
+    if isinstance(obj, list):
+        for v in obj:
+            got = find_words(v)
+            if got:
+                return got
+    return []
+
+
+def norm(t: str) -> str:
+    return re.sub(r"[^0-9A-Za-z가-힣]", "", t)
+
+
+def align(parts, words) -> list[tuple[float, float]]:
+    """가사 글자 수로 단어 타임스탬프를 파트에 나눠 준다. 나레이션은 (None, None)."""
+    times, i = [], 0
+    for p in parts:
+        if p["speaker"] == "narration":
+            times.append((None, None))
+            continue
+        need, got, start, end = len(norm("".join(p["lines"]))), 0, None, None
+        while i < len(words) and got < need:
+            n = len(norm(words[i]["w"]))
+            if n:
+                start = words[i]["s"] if start is None else start
+                end = words[i]["e"]
+                got += n
+            i += 1
+        times.append((start, end))
+    return times
 
 
 def separate(song: Path, work: Path) -> tuple[Path, Path]:
@@ -186,27 +252,42 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
     durs = durations(parts)
     for p, d in zip(parts, durs):
         print(p["speaker"], d, p["lines"])
-    song = work / "song.mp3"
+    song, metaf = work / "song_ts.mp3", work / "song_meta.json"
     if not song.exists():
-        song.write_bytes(compose(parts, durs))
+        audio, meta = compose(parts, durs)
+        song.write_bytes(audio)
+        metaf.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+        for d in ("stems",):
+            import shutil
+            shutil.rmtree(work / d, ignore_errors=True)
+        (work / "instrumental.wav").unlink(missing_ok=True)
+    meta = json.loads(metaf.read_text(encoding="utf-8"))
+    words = find_words(meta)
+    if not words:
+        raise SystemExit("단어 타임스탬프를 찾지 못했어요. 메타데이터 키: " + str(list(meta))[:300])
+    times = align(parts, words)
+    print("timestamps:", [(p["speaker"], t) for p, t in zip(parts, times)])
     vocal = next(iter((work / "stems").glob("vocal*")), None) if (work / "stems").exists() else None
     inst = work / "instrumental.wav"
     if not (vocal and inst.exists()):
         vocal, inst = separate(song, work)
     ensure_voices(vcfg)
 
-    pieces, t = [], 4000
-    for i, (p, d) in enumerate(zip(parts, durs)):
-        if p["speaker"] != "narration":
+    pieces = []
+    starts = [t[0] for t in times if t[0] is not None]
+    for i, (p, (s0, e0)) in enumerate(zip(parts, times)):
+        if p["speaker"] != "narration" and s0 is not None:
+            nxt = next((x for x in starts if x > s0), None)
+            t = int(max(0, s0 - 120))
+            end = min(e0 + 400, nxt - 60) if nxt else e0 + 600
+            d = int(end - t)
             seg = work / f"seg{i:02d}.wav"
             ff(["-ss", f"{t/1000:.3f}", "-t", f"{d/1000:.3f}", "-i", str(vocal), "-ac", "1", str(seg)])
             names = vcfg["all"]["mix"] if p["speaker"] == "all" else [p["speaker"]]
             for name in names:
                 o = work / f"seg{i:02d}_{name}.mp3"
-                if not o.exists():
-                    convert(seg, vcfg[name], o)
+                convert(seg, vcfg[name], o)
                 pieces.append((o, t, 1.0 / (len(names) ** 0.5)))
-        t += d
     args, filt = ["-i", str(inst)], []
     for k, (o, start, vol) in enumerate(pieces, start=1):
         args += ["-i", str(o)]
