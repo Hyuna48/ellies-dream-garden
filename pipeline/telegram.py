@@ -48,7 +48,8 @@ def send_audio(path: str, caption: str = "") -> None:
 
 def send_songs(plan_id: str) -> None:
     folder = ROOT / "assets" / "songs" / plan_id
-    versions = json.loads((folder / "versions.json").read_text(encoding="utf-8"))
+    latest = folder / "latest.json"
+    versions = json.loads((latest if latest.exists() else folder / "versions.json").read_text(encoding="utf-8"))
     send(f"🎵 {plan_id} 노래 {len(versions)}가지가 나왔어요. 들어 보고 마음에 드는 버전을 골라 주세요.\n"
          f"고르기: /song {plan_id} v1 (또는 v2, v3)")
     for v in versions:

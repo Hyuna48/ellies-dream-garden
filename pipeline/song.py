@@ -97,6 +97,8 @@ def main(plan_id: str, only: str = "") -> None:
     out = ROOT / "assets" / "songs" / plan_id
     out.mkdir(parents=True, exist_ok=True)
     key = os.environ["ELEVENLABS_API_KEY"].strip()
+    vfile = out / "versions.json"
+    old = json.loads(vfile.read_text(encoding="utf-8")) if vfile.exists() else []
     results = []
     for ver in VERSIONS:
         if only and ver["name"] not in only.split(","):
@@ -105,7 +107,10 @@ def main(plan_id: str, only: str = "") -> None:
         (out / f"{ver['name']}.mp3").write_bytes(audio)
         results.append({"version": ver["name"], "label": ver["label"], "song_id": song_id, "bytes": len(audio)})
         print(ver["name"], len(audio), "bytes")
-    (out / "versions.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
+    done = {r["version"] for r in results}
+    merged = sorted([o for o in old if o["version"] not in done] + results, key=lambda r: r["version"])
+    vfile.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+    (out / "latest.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
