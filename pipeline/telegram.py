@@ -35,6 +35,26 @@ def send(text: str) -> None:
         call("sendMessage", chat_id=chat_id(), text=text[i:i + 4000])
 
 
+def send_audio(path: str, caption: str = "") -> None:
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+    with open(path, "rb") as f:
+        r = requests.post(API.format(token=token, method="sendAudio"),
+                          data={"chat_id": chat_id(), "caption": caption[:1000], "title": Path(path).stem},
+                          files={"audio": f}, timeout=120)
+    body = r.json()
+    if not body.get("ok"):
+        raise SystemExit(f"텔레그램 sendAudio 실패 ({r.status_code}): {body.get('description')}")
+
+
+def send_songs(plan_id: str) -> None:
+    folder = ROOT / "assets" / "songs" / plan_id
+    versions = json.loads((folder / "versions.json").read_text(encoding="utf-8"))
+    send(f"🎵 {plan_id} 노래 {len(versions)}가지가 나왔어요. 들어 보고 마음에 드는 버전을 골라 주세요.\n"
+         f"고르기: /song {plan_id} v1 (또는 v2, v3)")
+    for v in versions:
+        send_audio(str(folder / f"{v['version']}.mp3"), f"{v['version']}: {v['label']}")
+
+
 def check() -> list[str]:
     """승인된 plan id 목록을 돌려준다. 지정한 채팅방의 메시지만 인정한다."""
     offset = int(OFFSET_FILE.read_text()) if OFFSET_FILE.exists() else 0
@@ -45,14 +65,17 @@ def check() -> list[str]:
         if str(msg.get("chat", {}).get("id")) != chat_id():
             continue
         parts = (msg.get("text") or "").strip().split(maxsplit=2)
-        if len(parts) < 2 or parts[0] not in ("/approve", "/revise"):
+        if len(parts) < 2 or parts[0] not in ("/approve", "/revise", "/song"):
             continue
         path = ROOT / "plans" / f"{parts[1]}.json"
         if not path.exists():
             send(f"기획안 {parts[1]} 을 찾지 못했어요.")
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        if parts[0] == "/approve":
+        if parts[0] == "/song":
+            data["song"] = parts[2] if len(parts) > 2 else ""
+            send(f"🎵 {parts[1]} 노래는 {data['song']} 로 정했어요.")
+        elif parts[0] == "/approve":
             data["status"] = "approved"
             approved.append("approve:" + parts[1])
             send(f"✅ {parts[1]} 승인됨. 제작을 시작할게요.")
@@ -69,5 +92,7 @@ def check() -> list[str]:
 if __name__ == "__main__":
     if sys.argv[1] == "send":
         send(Path(sys.argv[2]).read_text(encoding="utf-8"))
+    elif sys.argv[1] == "songs":
+        send_songs(sys.argv[2])
     elif sys.argv[1] == "check":
         print("\n".join(check()))

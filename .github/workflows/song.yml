@@ -1,0 +1,38 @@
+name: 4. 노래 만들기
+on:
+  workflow_dispatch:
+    inputs:
+      plan_id:
+        description: "승인된 기획안 ID (예: ep01)"
+        required: true
+      versions:
+        description: "만들 버전 (비우면 v1,v2,v3 모두)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  song:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: 노래 생성
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m pipeline.song "${{ inputs.plan_id }}" "${{ inputs.versions }}"
+      - name: 저장
+        run: |
+          git config user.name "ellie-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f assets/songs
+          git commit -m "노래: ${{ inputs.plan_id }}"
+          git pull --rebase -q && git push
+      - name: 텔레그램으로 보내기
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m pipeline.telegram songs "${{ inputs.plan_id }}"

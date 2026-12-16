@@ -6,3 +6,4 @@ output/
 *.mp4
 *.wav
 *.mp3
+!assets/songs/**/*.mp3
