@@ -38,4 +38,4 @@ pitch = 5
 
 [all]
 # 다같이 부르는 부분: 아래 캐릭터 목소리를 겹쳐서 합창처럼
-mix = ["ellie", "rosie", "lily", "jackie"]
+mix = ["ellie", "rosie", "lily"]  # 합창은 맑은 여성 목소리만

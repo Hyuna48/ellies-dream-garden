@@ -29,6 +29,13 @@ STYLES = ["bright upbeat Korean children's song", "happy and bouncy", "around 11
 NEG = ["slow ballad", "sad", "dark", "heavy rock", "EDM drops", "screaming", "harsh", "distortion",
        "deep male vocals", "operatic"]
 MS_PER_LINE = 4600
+MODEL = os.environ.get("MUSIC_MODEL", "music_v1")
+STYLES_V2 = ["Korean nursery rhyme for toddlers", "very simple catchy repetitive melody in a narrow note range",
+             "classic children's song feel", "major key", "around 108 bpm",
+             "clear, pure, sweet bright female vocal, innocent and cheerful",
+             "glockenspiel", "ukulele", "soft toy piano", "light hand claps", "warm and gentle"]
+NEG_V2 = ["male vocals", "deep voice", "rap", "autotune", "complex melody", "jazz chords", "minor key",
+          "sad", "dark", "heavy drums", "EDM", "screaming", "distortion"]
 
 
 def H():
@@ -95,7 +102,29 @@ def durations(parts):
     return out
 
 
+def compose_v2(parts, durs) -> tuple[bytes, dict]:
+    chunks = [{"text": "[Intro] {short bright instrumental}", "duration_ms": 4000,
+               "positive_styles": STYLES_V2, "negative_styles": NEG_V2}]
+    for i, (p, d) in enumerate(zip(parts, durs)):
+        if p["speaker"] == "narration":
+            text = "[Break] {soft instrumental only, no vocals}"
+        else:
+            who = "{everyone sings together}" if p["speaker"] == "all" else "{solo, clear sweet voice}"
+            text = f"[{p['section']}] {who}\n" + "\n".join(p["lines"])
+        chunks.append({"text": text, "duration_ms": d, "positive_styles": STYLES_V2, "negative_styles": NEG_V2})
+    chunks.append({"text": "[Outro] {short happy ending}", "duration_ms": 4000,
+                   "positive_styles": STYLES_V2, "negative_styles": NEG_V2})
+    body = {"model_id": MODEL, "composition_plan": {"chunks": chunks}, "with_timestamps": True}
+    r = requests.post(f"{BASE}/music/detailed", params={"output_format": "mp3_44100_192"}, json=body,
+                      headers=H(), timeout=900)
+    if r.status_code != 200:
+        raise SystemExit(f"노래 생성 오류 {r.status_code}: {r.text[:500]}")
+    return split_multipart(r)
+
+
 def compose(parts, durs) -> tuple[bytes, dict]:
+    if MODEL != "music_v1":
+        return compose_v2(parts, durs)
     secs = [{"section_name": "Intro", "positive_local_styles": ["short bright instrumental intro"],
              "negative_local_styles": [], "duration_ms": 4000, "lines": []}]
     for i, (p, d) in enumerate(zip(parts, durs)):
@@ -242,7 +271,7 @@ def main(plan_id: str, until_first_chorus: bool) -> None:
         raise SystemExit(f"{plan_id} 은 아직 승인되지 않았어요")
     with open(ROOT / "config/voices.toml", "rb") as f:
         vcfg = tomllib.load(f)
-    tag = "test1" if until_first_chorus else "full"
+    tag = ("test1" if until_first_chorus else "full") + os.environ.get("TAG_SUFFIX", "")
     work = ROOT / "assets" / "songs" / plan_id / f"src_{tag}"  # 중간 결과 저장: 다시 돌릴 때 재사용
     work.mkdir(parents=True, exist_ok=True)
     out_dir = ROOT / "assets" / "songs" / plan_id

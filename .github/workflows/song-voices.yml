@@ -9,6 +9,12 @@ on:
         description: "1절과 첫 후렴만 시험으로 만들기"
         type: boolean
         default: true
+      model:
+        description: "음악 모델 (music_v1, music_v2, music_v2_5)"
+        default: "music_v2_5"
+      tag:
+        description: "결과 이름 뒤에 붙일 표시 (예: b)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -23,6 +29,8 @@ jobs:
       - name: 노래 생성과 목소리 변환
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          MUSIC_MODEL: ${{ inputs.model }}
+          TAG_SUFFIX: ${{ inputs.tag }}
         run: python -m pipeline.song_voices "${{ inputs.plan_id }}" ${{ inputs.test_first_verse && '--until-first-chorus' || '' }}
       - name: 저장 (실패해도 중간 결과 보관)
         if: always()
