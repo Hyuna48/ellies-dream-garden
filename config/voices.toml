@@ -1,0 +1,41 @@
+# 캐릭터별 목소리 (ElevenLabs 공개 라이브러리, 어른 성우의 만화풍 목소리)
+# pitch: 노래 목소리 변환 시 음높이(반음). owner: 공개 라이브러리 소유자 ID
+[ellie]
+name = "Sol - Sweet, Cute, and Lovable"
+owner = "19227ef4c279fb40623d3c5f8d11a405788806b776e62942e165cb5f3cd4e902"
+voice_id = "rktThUwWbbFcs6j3LkWs"
+pitch = 3
+
+[mei]
+name = "Sloli - Warm & Friendly Korean"
+owner = "cb9f90ba9e94bf62252eed06c5bf9c65e696a8011bd35f1c71a604fe2f5f64df"
+voice_id = "1AVl0nPZHzFoNVfV5np9"
+pitch = 0
+
+[rosie]
+name = "Lola - Young Anime & Cartoon"
+owner = "4b939ae9ec7cfd4faecea4e2897cec7bbdf098e3bce27f7c7193179b7729ac35"
+voice_id = "N6qqKFFNwjlxdW6BXD71"
+pitch = 2
+
+[lily]
+name = "Duri - Gentle and cute"
+owner = "60a93f16d8253b840d670bd72c356851790395f4150373729204841a5efaef0d"
+voice_id = "gT64YmObGzsf52kf6Vpk"
+pitch = 2
+
+[jackie]
+name = "Adik M - Playful Cartoon Character"
+owner = "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6"
+voice_id = "pt0Iailp6NXMdRw1n3c5"
+pitch = 2
+
+[tori]
+name = "Valf - High-Pitched, Cute Anime"
+owner = "edb29bf3ecacd3634096c4bc62c0537e04cbfb94cf27cd2babced5c1709800d6"
+voice_id = "XvLoeRMiL61xTijlXYxl"
+pitch = 5
+
+[all]
+# 다같이 부르는 부분: 아래 캐릭터 목소리를 겹쳐서 합창처럼
+mix = ["ellie", "rosie", "lily", "jackie"]

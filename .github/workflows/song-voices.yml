@@ -1,0 +1,33 @@
+name: 5. 캐릭터 목소리 노래 만들기
+on:
+  workflow_dispatch:
+    inputs:
+      plan_id:
+        description: "승인된 기획안 ID (예: ep01)"
+        required: true
+      test_first_verse:
+        description: "1절과 첫 후렴만 시험으로 만들기"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  song:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install requests
+      - name: 노래 생성과 목소리 변환
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m pipeline.song_voices "${{ inputs.plan_id }}" ${{ inputs.test_first_verse && '--until-first-chorus' || '' }}
+      - name: 저장
+        run: |
+          git config user.name "ellie-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f assets/songs
+          git commit -m "캐릭터 목소리 노래: ${{ inputs.plan_id }}"
+          git pull --rebase -q && git push
