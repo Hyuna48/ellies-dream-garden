@@ -174,7 +174,16 @@ def find_words(obj) -> list[dict]:
         ek = next((k for k in ("end_ms", "end", "end_time", "endMs") if k in keys), None)
         if tk and sk and ek:
             scale = 1 if "ms" in sk.lower() else 1000
-            return [{"w": str(o[tk]), "s": float(o[sk]) * scale, "e": float(o[ek]) * scale} for o in obj]
+            words, inside = [], False
+            for o in obj:  # {연출 지시} 단어는 부르는 가사가 아니므로 뺀다
+                w = str(o[tk])
+                if w.startswith("{"):
+                    inside = True
+                if not inside:
+                    words.append({"w": w, "s": float(o[sk]) * scale, "e": float(o[ek]) * scale})
+                if w.endswith("}"):
+                    inside = False
+            return words
     if isinstance(obj, dict):
         for v in obj.values():
             got = find_words(v)
